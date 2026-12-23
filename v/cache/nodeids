@@ -1,0 +1,18 @@
+[
+  "tests/test_agents_and_workflow.py::test_each_agent_separately_with_mock_adapters",
+  "tests/test_agents_and_workflow.py::test_full_langgraph_workflow_and_thread_continuation",
+  "tests/test_agents_and_workflow.py::test_natural_language_parser_extracts_core_fields",
+  "tests/test_agents_and_workflow.py::test_travel_request_rejects_invalid_date_order",
+  "tests/test_agents_and_workflow.py::test_travel_request_rejects_low_budget",
+  "tests/test_agents_and_workflow.py::test_travel_request_rejects_same_origin_and_destination",
+  "tests/test_agents_and_workflow.py::test_travel_request_valid",
+  "tests/test_api.py::test_auth_admin_protection_and_planner_backdrop",
+  "tests/test_api.py::test_auth_login_surrounding_tiers_and_planner_backdrop",
+  "tests/test_api.py::test_contact_endpoint",
+  "tests/test_api.py::test_health_and_pages",
+  "tests/test_api.py::test_natural_language_endpoint_and_error_handling",
+  "tests/test_api.py::test_plan_trip_api_lifecycle_and_history",
+  "tests/test_destinations.py::test_all_51_destinations_have_unique_existing_images",
+  "tests/test_destinations.py::test_destinations_have_all_transport_and_budget_tiers",
+  "tests/test_destinations.py::test_filter_and_lookup_destinations"
+]
